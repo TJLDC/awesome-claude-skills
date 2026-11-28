@@ -179,6 +179,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 
 ### Creative & Media
 
+- [ai-influencer-shot-planner](https://github.com/TJLDC/virtualinflu-skills/tree/main/skills/ai-influencer-shot-planner) - Turns one line of idea into a filmable plan for a realistic AI influencer: a locked character sheet, a 3-5 shot table, and one image plus one motion prompt per shot, with five recurring short-video formats. Plans only; no model calls. *By [@TJLDC](https://github.com/TJLDC)*
 - [anydesign](https://github.com/uxKero/anydesign) - Analyzes any image, URL, or Figma file and generates a structured `design.md` with the full design system, component inventory, and reconstruction notes — portable to v0, Lovable, Cursor or any AI builder. *By [@uxKero](https://github.com/uxKero)*
 - [Canvas Design](./canvas-design/) - Creates beautiful visual art in PNG and PDF documents using design philosophy and aesthetic principles for posters, designs, and static pieces.
 - [imagen](https://github.com/sanjay3290/ai-skills/tree/main/skills/imagen) - Generate images using Google Gemini's image generation API for UI mockups, icons, illustrations, and visual assets. *By [@sanjay3290](https://github.com/sanjay3290)*
